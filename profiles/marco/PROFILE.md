@@ -15,13 +15,29 @@ Default maximum subagent concurrency is **four**, unless explicitly overridden.
 Planners prefer **MAX when supported, otherwise HIGH**; other roles use workload-
 appropriate effort. Unsupported settings are not permission to silently substitute.
 
-Preferences: Gemini Flash for economical leadership/scouting/routine work; Claude
-Haiku for narrow low-cost execution; authorized Claude Opus for difficult planning,
-architecture, and synthesis; Sol for architecture-heavy reasoning; Luna and Terra
-for verification/review; Argon for designated escalation or independent review;
-DeepSeek API as a provider option. Verify access and capabilities at use time.
+Preferences: Gemini 4 Hydrogen for economical leadership/scouting/routine work;
+Claude Haiku for narrow low-cost execution; authorized Claude Opus for difficult
+planning, architecture, and synthesis; Sol for architecture-heavy reasoning;
+Luna and Terra for verification/review; Gemini 4 Neon for designated escalation
+or independent review; Gemini 4 Carbon for separately authorized frontier
+architecture, research, coordination, and deep audit. DeepSeek API remains a
+provider option. Verify access and capabilities at use time.
 
 Operator checkpoint succession (2026-11-18): **GPT-6.2 Sol replaces GPT-6.1 Sol, and GPT-6.2 Astra replaces GPT-6 Astra globally** wherever those exact families are selected. This updates model identity, not an authorization to move between tiers, alter role assignments, silently fall back, or bypass local availability preflight. See [GPT-6.2 migration guidance](gpt-6-2.md). Astra may be absent from historical model-source snapshots but is now explicitly recorded as a current operator preference.
+
+Operator Gemini roster update (2026-11-24): **Gemini 4 Carbon** (`gemini-4-carbon`) is an
+additional **AGY/Antigravity** frontier reasoning route, not a global replacement.
+Use Carbon Medium as the default within its authorized frontier role; raise to High
+only for complex multi-repository architecture, subtle debugging, rigorous research,
+or deep audit. Google supports **Low / Medium / High, not XHigh** for Carbon. AGY
+CLI model slugs are `gemini-4-carbon-low`, `gemini-4-carbon-medium`, and
+`gemini-4-carbon-high`. The operator reports access, but this repository has
+not tested the live account or Pi dispatch. Read the
+[Carbon prompting and integration guide](gemini-4-carbon.md). **Gemini 4 Neon**
+remains the November 19 Argon successor for usual escalations (High default;
+XHigh only when authorized and verified), while **Gemini 4 Hydrogen** stays the
+separate fast execution route. No provider setting, credential, runtime config,
+or implicit fallback changes are authorized by this documentation update.
 
 Operator model update (2026-11-10): **Claude Fable 5.2 supersedes Fable
 5.1 whenever an authorized route already calls for Fable.** This is not

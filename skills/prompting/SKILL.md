@@ -21,7 +21,11 @@ when available and applicable platform/project instructions in all cases.
    compatible advice; retain higher-priority authority, scope, and security
    constraints. For Marco's adopted profile, apply the global Sol/Astra
    checkpoint succession in `profiles/marco/gpt-6-2.md` before dispatch;
-   preflight the resulting exact checkpoint without silent fallback.
+   preflight the resulting exact checkpoint without silent fallback. For
+   authorized Gemini 4 Carbon work in AGY, consult
+   `profiles/marco/gemini-4-carbon.md`: choose the exact effort-pinned CLI
+   model, prefer Medium and authorize High escalation, never request Carbon
+   XHigh, and preserve independent verification and the merge gate.
 7. Request concise output with useful evidence, revision identifiers, uncertainty,
    and outstanding issues. Remove procedural detail that does not reduce risk or
    resolve ambiguity. Do not hide necessary evidence to meet a brevity target.
