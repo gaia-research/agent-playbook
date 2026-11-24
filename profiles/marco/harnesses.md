@@ -92,6 +92,26 @@ No separate Agy/Antigravity ACP subagent integration was verified. An explicit A
 request must fail closed until its installed implementation and syntax are checked.
 Do not conflate the historical Agy persona with newer Argon escalation routes.
 
+### Gemini 4 Carbon in AGY (2026-11-24)
+
+Carbon is an additional operator-authorized frontier path, separate from Neon
+and Hydrogen. Google's official model ID is `gemini-4-carbon`; AGY CLI offers
+effort-pinned slugs `gemini-4-carbon-low`, `gemini-4-carbon-medium`, and
+`gemini-4-carbon-high`. Use Medium normally within the explicitly authorized
+Carbon role; High for escalated difficulty. Carbon XHigh is not officially
+supported. Before dispatch, run `agy models` locally and inspect the actual
+model, effort, provider/identity, permissions, and quota. The operator reports
+Carbon appeared in AGY; this repo has not made a live provider call.
+
+AGY's `Orchestrator (Carbon)` is a separate mode which coordinates a Carbon
+planner with a faster executor (typically Hydrogen). It does not replace an
+explicit standalone Carbon assignment or independent Terra review; it must be
+selected and authorized by the operator. No automatic configuration or
+provider/credential edits belong in this docs-only change. Follow the
+[Carbon guide](gemini-4-carbon.md) and Google's
+[official AGY model catalog](https://antigravity.google/docs/models) and
+[CLI model slugs](https://antigravity.google/docs/cli/headless/).
+
 DeepSeek is an operator-authorized provider option; `deepseek/deepseek-flash:high`
 is a source-observed candidate, not a guarantee of account access or model support.
 Use the provider's [model-list API documentation](https://api-docs.deepseek.com/api/list-models/)

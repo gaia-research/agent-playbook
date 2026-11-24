@@ -1,5 +1,5 @@
 # Declarative profile data, not native harness config.
-as_of: "2026-11-18"
+as_of: "2026-11-24"
 source: "https://github.com/mbtiongson1/pi-config"
 source_revision: "176a5956b7c35775b204e4bdb9e432521f33d730"
 evidence: mixed_source_config_and_official_provider_docs
@@ -49,7 +49,40 @@ models:
     model_id: gpt-6.1-terra
     observed_effort: max
     source_agent: planner-terra
+  # Current Gemini 4 roles (2026-11-24); these are operator decisions and
+  # official provider documentation, not verification of a live AGY session.
+  - alias: hydrogen
+    provider: antigravity
+    model_id: gemini-4-hydrogen
+    role: fast_execution
+    operator_decision: "2026-11-13"
+    documentation: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/get-started-with-gemini-4
+    runtime_verified: false
+  - alias: neon
+    provider: antigravity
+    model_id: gemini-4-neon
+    supersedes_for_gaia_routing: gemini-4-argon
+    role: high_reasoning_and_designated_escalation
+    operator_decision: "2026-11-19"
+    preferred_effort: high
+    documentation: https://antigravity.google/docs/models
+    runtime_verified: false
+  - alias: carbon
+    provider: antigravity
+    model_id: gemini-4-carbon
+    agy_cli_model_slugs: [gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-carbon-high]
+    role: explicitly_authorized_frontier_reasoning
+    operator_decision: "2026-11-24"
+    preferred_effort: medium
+    escalation_effort: high
+    supported_efforts_official: [low, medium, high]
+    evidence: official_google_docs_and_operator_reported_agy_availability
+    documentation: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-carbon
+    agy_documentation: https://antigravity.google/docs/cli/headless/
+    runtime_verified: false
   - alias: argon
+    historical: true
+    superseded_for_gaia_routing_by: gemini-4-neon
     provider: antigravity
     model_id: gemini-4-argon
     observed_effort: max
@@ -68,3 +101,5 @@ models:
 # is historical source evidence, not a runtime-verified 6.2 capability.
 # observed_effort is not a supported-efforts list. Check the actual model catalog.
 # No automatic translation from display labels or provider/billing substitutions.
+# Carbon is an ADDED frontier option, not a global replacement for Neon,
+# Hydrogen, Opus, Sol, Terra, Fable, or existing provider assignments.

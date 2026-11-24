@@ -1,17 +1,17 @@
 # Declarative defaults; must be resolved against local runtime before launch.
-as_of: "2026-11-08"
+as_of: "2026-11-24"
 max_subagents: 4
 planner_effort_preference: [max, high]
 other_effort: workload_appropriate
 fallback_policy: fail_closed_without_explicit_authorization
 credential_changes: never_implicit
 roles:
-  lead: {preferred: [flash]}
-  planner: {preferred: [opus, sol], requires_authorized_route: true}
-  scout: {preferred: [flash]}
-  worker: {preferred: [flash, haiku]}
-  reviewer: {preferred: [luna, terra], designated_alternative: argon}
-  advisor: {preferred: [sol, opus], designated_alternative: argon}
+  lead: {preferred: [hydrogen]}
+  planner: {preferred: [opus, sol], authorized_frontier_option: carbon, requires_authorized_route: true}
+  scout: {preferred: [hydrogen]}
+  worker: {preferred: [hydrogen, haiku]}
+  reviewer: {preferred: [luna, terra], designated_alternative: neon, authorized_deep_audit_option: carbon}
+  advisor: {preferred: [sol, opus], designated_alternative: neon, authorized_frontier_option: carbon}
 # Preference lists are choices for explicit planning, never automatic fallback chains.
 provider_option: deepseek
 aliases:
@@ -33,3 +33,11 @@ source_observed_targets:
   scout: "antigravity/gemini-3.8-flash:minimal"
 # These match committed generic definitions at models.yaml's source_revision.
 # Their presence is source evidence, not proof of loaded aliases or account access.
+
+# 2026-11-24: Carbon is additive, not a replacement or a default. For
+# multi-repository architecture, cross-system debugging, scientific research,
+# and rigorous audits, explicit operator authorization may select Carbon Medium
+# (default) or High (escalated). AGY CLI slugs have the effort suffix; preflight
+# the resolved route. Carbon XHigh is NOT supported. Neon remains an independent
+# High/XHigh capable escalation route; Hydrogen remains the fast executor.
+# Historical Flash/Argon source mappings below are not current defaults.
