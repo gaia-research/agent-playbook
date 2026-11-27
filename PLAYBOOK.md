@@ -46,6 +46,36 @@ what passed, what was skipped, and why. Unknown or untested does not mean passed
 Keep output concise but preserve reproducible evidence, unresolved issues, and
 exact revision identifiers. The GitHub convention below defines the delivery receipt.
 
+## Review jurisdiction and bounded convergence
+
+Centralize access to a consistent engineering reviewer across orchestrators and
+harnesses when the operator has configured one. The reviewer independently
+reports defects, risks, and supporting evidence; the dispatching lead remains
+accountable for triage, acceptance, and delivery.
+
+Review authority is domain-specific. Code, engineering correctness, and
+mechanical visual checks (for example layout implementation, responsiveness,
+and testable rendering defects) belong to the engineering review lane.
+Subjective visual design acceptance (composition, taste, polish, visual
+coherence, and whether a design is good enough to ship) belongs to the
+designated visual lead with visual inspection capability. An engineering
+reviewer's clean report cannot substitute for the visual lead's final design
+approval. Mixed code-and-design work needs both lanes on their respective scope.
+
+Avoid unbounded review/fix cycles. The accountable orchestrator must triage
+findings by impact, evidence, project requirements, and cost of further
+iteration. Fix genuine release-blocking findings; accept, defer, or explicitly
+waive non-blocking findings when the quality threshold is met. A reviewer
+recommendation is not automatically an immutable stop: the lead may proceed
+despite a reviewer-suggested block **only** if the finding is demonstrably
+non-critical and the lead records its rationale, residual risk, and follow-up
+owner or disposition in the handoff. Prefer a bounded verification pass over
+repeated speculative rounds. Never waive independently established safety or
+security vulnerabilities, material correctness/data-loss risks, failing
+required checks, protected-branch rules, explicit operator holds, or other
+mandatory release gates. Escalate unresolved critical disagreements instead
+of silently overriding them. Reviewer findings remain visible even if waived.
+
 ## Boundaries
 
 No automatic installation, persistent-memory writes, or personal-profile adoption.

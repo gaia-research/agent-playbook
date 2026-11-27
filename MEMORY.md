@@ -15,6 +15,18 @@ actual artifacts. Keep preview, merge, deployment, and end-to-end proof separate
 Use concise evidence and explicit unresolved states. Do not silently fall back to
 another model/provider or expand authority. Prefer existing canonical workflows.
 
+## Review governance in brief
+
+Use a shared, independent engineering reviewer where configured for consistent
+code, engineering, and mechanical visual checks. The designated visually
+capable design lead owns final aesthetic/design acceptance; engineering approval
+does not confer that stamp. The orchestrator owns risk-based triage and can
+document a reasoned waiver of non-blocking findings rather than enter unbounded
+review loops. Preserve critical safety, security, correctness, mandatory test,
+and protected release gates; document waivers and unresolved findings in the
+handoff. See [PLAYBOOK.md](PLAYBOOK.md) for the binding policy and the adopted
+operator profile for reviewer identities.
+
 ## Organize context or memory
 
 1. Read the full playbook when accessible. If only this file is available, explain
