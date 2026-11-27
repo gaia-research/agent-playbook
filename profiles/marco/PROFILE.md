@@ -54,6 +54,27 @@ specialist fails closed if unavailable. Parallelize independent tasks, reconcile
 results, and verify actual outcomes. For substantial Pi fan-outs use `action:
 "plan"` where supported before dispatch.
 
+## Review routing and convergence (operator decision, 2026-11-27)
+
+Use the centralized `pi-reviewer` path to democratize access to a consistent
+independent reviewer across Claude, Antigravity/AGY, and Pi where preflighted.
+**Terra is the default for engineering and code review**, including
+mechanical/testable visual implementation problems. The dispatching **Claude
+visual-design lead or orchestrator** (for example an authorized Opus or Fable
+lead) must inspect and give the **sole final visual design quality stamp**.
+Terra must not be treated as the aesthetic sign-off authority. A mixed visual
+engineering PR needs Terra's engineering assessment and the Claude lead's
+design acceptance within their separate jurisdictions.
+
+The lead may reject a Terra-proposed block for a substantiated non-critical
+finding and proceed at a satisficing quality threshold, even while the operator
+is AFK. Avoid 20-round review loops. Preserve the finding and document why it
+is non-blocking, what validation passed, residual risk, and any follow-up in
+the handoff. This is **not** permission to waive serious safety/security or
+correctness defects, mandatory tests, protected-main constraints, or an
+explicit operator hold. Escalate critical disputes. All existing push, merge,
+deploy, and independent-review authority boundaries still apply.
+
 ## Naming and delivery
 
 When using the operator's Luna/Terra/Sol/Astra naming scheme, display names are
