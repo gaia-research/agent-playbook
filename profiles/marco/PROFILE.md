@@ -43,6 +43,9 @@ Operator AGY team roster decision (2026-11-30): **native `/swarm` is now an
 available, opt-in team execution mechanism**, not a new default. An explicit
 `/swarm` request or named coordinator plus multiple parallel workers authorizes
 swarm dispatch (for example, Neon lead with Hydrogen, Neon, and Carbon workers).
+**Hydrogen, Neon, and Carbon are preferences, not a closed roster.** Explicitly
+authorized AGY-supported models, including Claude Sonnet and Opus, may serve as
+coordinator or worker after model-picker, effort, and permission preflight.
 Without that explicit authorization, use solo or the ordinary single-conversation
 Neon + Hydrogen Orchestrator. The word "orchestrate" alone is insufficient.
 Swarm workers have independent contexts and communicate on a shared board;
