@@ -24,14 +24,22 @@ PLAYBOOK.md when available; this procedure also works as a standalone skill.
    agent definitions, resolved provider/model/effort, access, tools, isolation,
    concurrency, budgets, and fallback behavior. Confirm requested identities are
    available. Do not treat a package name or template as runtime proof.
-4. For any harness, reject silent fallback or escalation. Honor operator overrides;
+4. For an adopted AGY profile, read `profiles/marco/agy-swarm.md` before team
+   dispatch. Native `/swarm` is available only for an explicitly authorized
+   multi-worker roster or explicit `/swarm` direction; it is never the implicit
+   meaning of "orchestrate". Otherwise use solo or the ordinary single-conversation
+   Neon + Hydrogen Orchestrator, as authorized. For swarm work, pin coordinator
+   and worker model/effort identities, use a shared board and bounded independent
+   scopes, verify the installed CLI/App supports the command, and retain independent
+   review and operator release gates. Never silently switch execution mechanisms.
+5. For any harness, reject silent fallback or escalation. Honor operator overrides;
    explicit specialist requests fail closed. Never change credentials implicitly. A missing identity, unsupported effort,
    or changed billing route needs a visible diagnostic and an authorized choice.
-5. Give each child a bounded objective, owned files or read-only scope, inputs,
+6. Give each child a bounded objective, owned files or read-only scope, inputs,
    allowed actions, budget, stopping boundary, and evidence contract. Name agents
    according to the adopted profile. Bound parallelism to independent work and
    available capacity; isolate overlapping writes or serialize them.
-6. Inspect results and integrate deliberately. Escalate uncertainty with evidence
+7. Inspect results and integrate deliberately. Escalate uncertainty with evidence
    and a concrete proposed change. Stop at the agreed boundary. Distinguish a
    completed child task from completion of the overall objective.
 
