@@ -43,7 +43,9 @@ Use [the profile template](profiles/template/PROFILE.md), or explicitly opt into
 either profile. The YAML files are playbook data, not native harness config.
 See [harness boundaries](profiles/marco/harnesses.md) before adapting them.
 The profile records [GPT-6.2 Sol/Astra checkpoint succession and prompting guidance](profiles/marco/gpt-6-2.md), plus the conditional [Fable 5.2 preference and
-provider-specific prompting guidance](profiles/marco/fable-5-2.md); it is not
-a universal default or a proof of model availability.
+provider-specific prompting guidance](profiles/marco/fable-5-2.md). The
+[AGY native swarm policy](profiles/marco/agy-swarm.md) governs explicitly
+authorized multi-worker team prompts; ordinary orchestration remains solo or
+Neon + Hydrogen. Profiles are not universal defaults or proof of model availability.
 
 Examples: [task](examples/task.md), [review](examples/review.md).

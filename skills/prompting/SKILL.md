@@ -13,6 +13,12 @@ when available and applicable platform/project instructions in all cases.
 3. Define scope, constraints, permissions, and explicit stopping boundaries.
 4. Identify relevant tools, skills, and an authorized delegation strategy. Define
    a falsifiable done condition using observable artifacts and appropriate validation.
+   For Marco's adopted AGY profile, use `profiles/marco/agy-swarm.md` to select
+   solo, ordinary Neon + Hydrogen Orchestrator, or explicitly authorized native
+   `/swarm`. A named lead plus multiple parallel workers authorizes a swarm;
+   generic "orchestrate" wording does not. In an authorized AGY swarm brief,
+   start with `/swarm <task>` and specify coordinator, each worker's exact
+   model/effort, ownership, verification, concurrency, and authority.
 5. For capable agents, specify outcomes and let them choose routine implementation
    details. For mechanical workers, specify exact transformations and checks.
 6. Prefer an existing canonical skill/tool; avoid recreating its instructions.

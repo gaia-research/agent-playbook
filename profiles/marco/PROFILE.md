@@ -39,6 +39,21 @@ XHigh only when authorized and verified), while **Gemini 4 Hydrogen** stays the
 separate fast execution route. No provider setting, credential, runtime config,
 or implicit fallback changes are authorized by this documentation update.
 
+Operator AGY team roster decision (2026-11-30): **native `/swarm` is now an
+available, opt-in team execution mechanism**, not a new default. An explicit
+`/swarm` request or named coordinator plus multiple parallel workers authorizes
+swarm dispatch (for example, Neon lead with Hydrogen, Neon, and Carbon workers).
+**Hydrogen, Neon, and Carbon are preferences, not a closed roster.** Explicitly
+authorized AGY-supported models, including Claude Sonnet and Opus, may serve as
+coordinator or worker after model-picker, effort, and permission preflight.
+Without that explicit authorization, use solo or the ordinary single-conversation
+Neon + Hydrogen Orchestrator. The word "orchestrate" alone is insufficient.
+Swarm workers have independent contexts and communicate on a shared board;
+pin each authorized model/effort and scope, observe the four-child concurrency
+preference where enforceable, and preserve independent review, quota, and release
+gates. See [AGY swarm prompting and dispatch](agy-swarm.md). This does not
+change Pi or Claude delegation policy or enable any runtime setting.
+
 Operator model update (2026-11-10): **Claude Fable 5.2 supersedes Fable
 5.1 whenever an authorized route already calls for Fable.** This is not
 a default upgrade from Opus, Haiku, Flash, or any other tier. Follow the

@@ -41,3 +41,20 @@ source_observed_targets:
 # the resolved route. Carbon XHigh is NOT supported. Neon remains an independent
 # High/XHigh capable escalation route; Hydrogen remains the fast executor.
 # Historical Flash/Argon source mappings below are not current defaults.
+
+# AGY-specific team mode policy (2026-11-30); declarative, not runtime config.
+agy_team_dispatch:
+  default_modes: [solo, neon_hydrogen_orchestrator]
+  native_swarm_command: "/swarm <task>"
+  native_swarm_requires: explicit_swarm_or_named_coordinator_plus_parallel_workers
+  preferred_swarm_coordinator: neon
+  preferred_swarm_workers: [hydrogen, neon, carbon]
+  worker_model_policy: any_explicitly_authorized_available_agy_model
+  coordinator_model_policy: any_explicitly_authorized_available_agy_model
+  other_allowed_examples: [claude_sonnet, claude_opus]
+  # Examples are not a model allowlist; the live AGY picker determines support.
+  exact_model_effort_preflight: required_for_each_agent
+  worker_ownership_and_shared_board: required
+  independent_review_and_release_gates: preserved
+  child_concurrency_limit: 4
+  silent_mode_fallback: forbidden
