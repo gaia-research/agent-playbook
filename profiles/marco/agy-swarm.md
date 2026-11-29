@@ -17,7 +17,10 @@ The word "orchestrate", a difficult task, or a request for a single assistant an
 executor is **not** swarm authorization. Do not silently upgrade either default
 mode into a swarm. Conversely, when the operator explicitly specifies parallel
 workers (for example, "Neon lead with Hydrogen, Neon, and Carbon workers"), draft
-an AGY `/swarm` prompt and retain the specified roster. Explicit overrides win.
+an AGY `/swarm` prompt and retain the specified roster. **Hydrogen, Neon, and
+Carbon are preferred examples, not an exclusive allowlist**. Any AGY model-picker
+agent may serve as coordinator or worker when expressly selected and available,
+including Claude Sonnet and Claude Opus. Explicit overrides win.
 
 ## AGY swarm dispatch contract
 
@@ -26,9 +29,11 @@ an AGY `/swarm` prompt and retain the specified roster. Explicit overrides win.
    command picker; a literal prompt does not establish that a native swarm ran.
 2. Name the coordinator and **each** worker, with its intended job, exact
    provider/model/effort where specified, files or read-only scope, acceptance
-   evidence, and allowed actions. The roster can mix Hydrogen, Neon, and Carbon;
-   assigning Neon both as coordinator and as a distinct worker is permitted when
-   expressly requested. These names are examples, not a fixed mandatory roster.
+   evidence, and allowed actions. Prefer Hydrogen, Neon, and Carbon where they
+   fit, but **do not constrain an authorized swarm to these three models**:
+   Claude Sonnet, Claude Opus, and any other model exposed in the AGY picker
+   can be coordinator or worker when explicitly authorized and preflighted.
+   Assigning the same model to coordinator and a distinct worker is permissible.
 3. Before dispatch, verify local `/swarm` availability, exact model and effort
    mapping in the current AGY runtime, credentials/permissions, quota, and
    allowed worker count. Do not assume the written brief or an inherited picker
@@ -53,7 +58,9 @@ an AGY `/swarm` prompt and retain the specified roster. Explicit overrides win.
 ## Example prompt for an explicitly authorized AGY swarm
 
 Adapt effort values to the operator's **current explicit request** and local
-preflight. The example itself does not configure models or grant permissions.
+preflight. This **illustrative preferred roster** is not mandatory: replace any
+coordinator or worker with an explicitly authorized available AGY model, such as
+Claude Sonnet or Opus. The example does not configure models or grant permissions.
 
 ```text
 /swarm Implement [bounded mission] in [repository/branch].
@@ -77,8 +84,11 @@ Done: [tests, artifacts, review evidence, pushed PR + handoff when authorized].
 
 - [Google Antigravity: Swarm (/swarm)](https://antigravity.google/docs/swarm/)
 - [Google Antigravity: Teamwork mechanisms](https://antigravity.google/docs/teamwork/)
+- [Google Antigravity: Choose a model](https://antigravity.google/docs/models)
 - [Google Antigravity changelog](https://antigravity.google/docs/changelog)
 
 Google documents `/swarm` as preview and quota-heavy, with named parallel workers
-and a shared board. Documentation was checked on 2026-11-30; **no live AGY
+and a shared board. Worker models may be selected from the AGY model picker,
+including supported partner models. Documentation was checked on 2026-11-30;
+**no live AGY
 swarm invocation or model pinning was tested** by this documentation change.
