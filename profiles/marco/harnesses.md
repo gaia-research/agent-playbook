@@ -112,6 +112,22 @@ provider/credential edits belong in this docs-only change. Follow the
 [official AGY model catalog](https://antigravity.google/docs/models) and
 [CLI model slugs](https://antigravity.google/docs/cli/headless/).
 
+### Native AGY `/swarm` for authorized teams (2026-11-30)
+
+The operator now authorizes `/swarm` as an **optional** AGY team mechanism when
+an explicit swarm is requested or a coordinator and multiple parallel worker
+roles are specified. Otherwise choose solo or the ordinary Neon + Hydrogen
+single-conversation Orchestrator; do not equate "orchestration" with a swarm.
+Native swarm uses named parallel workers with independent contexts and a shared
+board (CLI: `/swarm board`). Verify the installed App/CLI supports `/swarm`,
+confirm coordinator and each worker's actual model/effort/permissions, bound
+quota and child concurrency, isolate overlapping edits, and keep separate
+independent review and release authorization. Text in a prompt alone does **not**
+prove model selection was applied in the local AGY runtime. The explicit dispatch
+contract and sample prompt are in [AGY swarm guidance](agy-swarm.md), with
+[official Google documentation](https://antigravity.google/docs/swarm/).
+Swarm is preview/quota-heavy; no live AGY swarm was launched for this policy.
+
 DeepSeek is an operator-authorized provider option; `deepseek/deepseek-flash:high`
 is a source-observed candidate, not a guarantee of account access or model support.
 Use the provider's [model-list API documentation](https://api-docs.deepseek.com/api/list-models/)
