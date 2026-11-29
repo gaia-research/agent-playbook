@@ -47,8 +47,12 @@ agy_team_dispatch:
   default_modes: [solo, neon_hydrogen_orchestrator]
   native_swarm_command: "/swarm <task>"
   native_swarm_requires: explicit_swarm_or_named_coordinator_plus_parallel_workers
-  example_swarm_coordinator: neon
-  example_swarm_workers: [hydrogen, neon, carbon]
+  preferred_swarm_coordinator: neon
+  preferred_swarm_workers: [hydrogen, neon, carbon]
+  worker_model_policy: any_explicitly_authorized_available_agy_model
+  coordinator_model_policy: any_explicitly_authorized_available_agy_model
+  other_allowed_examples: [claude_sonnet, claude_opus]
+  # Examples are not a model allowlist; the live AGY picker determines support.
   exact_model_effort_preflight: required_for_each_agent
   worker_ownership_and_shared_board: required
   independent_review_and_release_gates: preserved
