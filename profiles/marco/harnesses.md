@@ -116,8 +116,12 @@ provider/credential edits belong in this docs-only change. Follow the
 
 The operator now authorizes `/swarm` as an **optional** AGY team mechanism when
 an explicit swarm is requested or a coordinator and multiple parallel worker
-roles are specified. Otherwise choose solo or the ordinary Neon + Hydrogen
-single-conversation Orchestrator; do not equate "orchestration" with a swarm.
+roles are specified. Preferred swarm models are Hydrogen, Neon, and Carbon,
+**not an exclusive roster**. The operator may name any AGY-supported model as
+coordinator or worker, including Claude Sonnet and Opus, when available in the
+live picker and explicitly authorized. Otherwise choose solo or the ordinary
+Neon + Hydrogen single-conversation Orchestrator; do not equate
+"orchestration" with a swarm.
 Native swarm uses named parallel workers with independent contexts and a shared
 board (CLI: `/swarm board`). Verify the installed App/CLI supports `/swarm`,
 confirm coordinator and each worker's actual model/effort/permissions, bound
