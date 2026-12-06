@@ -36,7 +36,7 @@ not tested the live account or Pi dispatch. Read the
 [Carbon prompting and integration guide](gemini-4-carbon.md). **Gemini 4 Neon**
 remains the November 19 Argon successor for usual escalations (High default;
 XHigh only when authorized and verified), while **Gemini 4 Hydrogen** stays the
-separate fast execution route. No provider setting, credential, runtime config,
+separate fast execution route (see [Hydrogen prompting and API notes](gemini-4-hydrogen.md)). No provider setting, credential, runtime config,
 or implicit fallback changes are authorized by this documentation update.
 
 Operator AGY team roster decision (2026-11-30): **native `/swarm` is now an
