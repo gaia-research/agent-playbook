@@ -45,6 +45,11 @@ preview proof, review, merge, deployment, and end-to-end proof. Record what ran,
 what passed, what was skipped, and why. Unknown or untested does not mean passed.
 Keep output concise but preserve reproducible evidence, unresolved issues, and
 exact revision identifiers. The GitHub convention below defines the delivery receipt.
+Each validation claim names the command or inspection method behind it; a claim
+with no stated method is reported as inspected or unverified. When a defect is
+fixed, land the smallest durable guard with it (a test or validator where one
+exists, otherwise a written rule at its single canonical home, referenced rather
+than copied) and cite it in the handoff.
 
 ## Review jurisdiction and bounded convergence
 
@@ -52,6 +57,10 @@ Centralize access to a consistent engineering reviewer across orchestrators and
 harnesses when the operator has configured one. The reviewer independently
 reports defects, risks, and supporting evidence; the dispatching lead remains
 accountable for triage, acceptance, and delivery.
+
+Independent means the reviewer is not the agent session, worker, or in-swarm
+verifier that authored the change, and the review is not the author's own
+self-check. The operator's own review or merge counts as independent.
 
 Review authority is domain-specific. Code, engineering correctness, and
 mechanical visual checks (for example layout implementation, responsiveness,
