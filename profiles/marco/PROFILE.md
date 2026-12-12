@@ -23,7 +23,7 @@ or independent review; Gemini 4 Carbon for separately authorized frontier
 architecture, research, coordination, and deep audit. DeepSeek API remains a
 provider option. Verify access and capabilities at use time.
 
-Operator checkpoint succession (2026-11-18): **GPT-6.2 Sol replaces GPT-6.1 Sol, and GPT-6.2 Astra replaces GPT-6 Astra globally** wherever those exact families are selected. This updates model identity, not an authorization to move between tiers, alter role assignments, silently fall back, or bypass local availability preflight. See [GPT-6.2 migration guidance](gpt-6-2.md). Astra may be absent from historical model-source snapshots but is now explicitly recorded as a current operator preference.
+Operator checkpoint succession (2026-12-12): **GPT-6.3 Astra (`gpt-6.3-astra`) replaces GPT-6.2 Astra globally** wherever Astra is already selected. GPT-6.2 Sol remains the active Sol checkpoint following the 2026-11-18 decision. This changes identity within the authorized family, not provider, effort, role, billing, or authority. Preflight each actual route and fail closed; no automatic fallback to older Astra or other models. See [Astra 6.3 guidance](gpt-6-3-astra.md) and [Sol 6.2 / historical succession](gpt-6-2.md).
 
 Operator Gemini roster update (2026-11-24): **Gemini 4 Carbon** (`gemini-4-carbon`) is an
 additional **AGY/Antigravity** frontier reasoning route, not a global replacement.
