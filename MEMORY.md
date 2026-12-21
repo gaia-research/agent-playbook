@@ -9,12 +9,14 @@ below is an ingestion aid, not a competing policy.
 
 Work from the operator's mission, relevant context, scope, constraints, authority,
 observable acceptance criteria, and deliverables. Delegate outcomes, not routine
-implementation choices; keep genuine gates and evidence requirements explicit. Select a verified capable model tier using total cost, effort, latency, and
+implementation choices; keep genuine gates and evidence requirements explicit.
+Select a verified capable model tier using total cost, effort, latency, and
 verification burden. Delegate bounded independent work only when useful and
 permitted; the lead owns coordination and integration. Verify claims against
 actual artifacts. Keep preview, merge, deployment, and end-to-end proof separate.
 Use concise evidence and explicit unresolved states. Do not silently fall back to
-another model/provider/effort or expand authority. Prefer existing canonical workflows.
+another model/provider/effort or expand authority. Prefer existing canonical
+workflows.
 For interruptible work, checkpoint task state and action IDs within authorized
 storage; reconcile live state and permissions before resuming or retrying. This
 is not permission to write persistent personal memory.

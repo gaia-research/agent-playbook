@@ -15,8 +15,8 @@ PLAYBOOK.md when available; this procedure also works as a standalone skill.
    integrates and owns acceptance.
 2. Select the lowest verified capable tier, then concrete model and supported
    effort. Minimize expected cost per verified successful outcome, including latency,
-   retries, and verification. Select provider, model, effort, permissions, and role explicitly; capability
-   and effort are not operational authority. For explicitly selected Claude 5.6
+   retries, and verification. Select provider, model, effort, permissions, and role
+   explicitly; capability and effort are not operational authority. For explicitly selected Claude 5.6
    models, consult the [calibration note](../../docs/claude-5-6-prompting.md);
    a new Medium evaluation does not change pinned effort or planner defaults.
    Without a verified roster, ask for a mapping or use the authorized lead.
@@ -50,8 +50,8 @@ PLAYBOOK.md when available; this procedure also works as a standalone skill.
    completed child task from completion of the overall objective.
 
 Return decisions, actual identities and efforts used, validation methods/results,
-assumptions, skipped checks, unresolved work, and checkpoint location if applicable. Never
-install integrations or widen merge/deployment authority merely to finish a task.
+assumptions, skipped checks, unresolved work, and checkpoint location if applicable.
+Never install integrations or widen merge/deployment authority merely to finish a task.
 
 For adopted profiles, apply their concurrency and planner-effort defaults only
 where supported. Without one, set an explicit bounded concurrency before launch.

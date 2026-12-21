@@ -19,13 +19,24 @@ coordinates integration and remains accountable; workers execute bounded tasks;
 reviewers independently inspect evidence; advisors recommend without assuming
 execution rights. Planning, preview, pushing, merging, deploying, and end-to-end
 operation are distinct permissions and completion states. Never infer merge or
-production authorization from approval of a preview.
+production authorization from approval of a preview. Verify and obtain required
+approvals before publishing to production; verify live operation separately afterward.
 
 ## Intent, evidence, and cost
 
-Give capable agents a mission, constraints, authority, and observable definition
-of done. Give routine workers precise mechanical instructions when judgment adds
-little. Prefer existing canonical tools and skills over another workflow.
+Give capable agents an outcome-oriented brief: mission, relevant context, scope,
+authority, observable acceptance criteria, and deliverables. Leave reversible
+implementation choices to the agent; prescribe a method only when compatibility,
+risk, reproducibility, or an explicit requirement justifies it. Give routine
+workers precise mechanical instructions when judgment adds little. Prefer existing
+canonical tools and skills over another workflow. Remove redundant reasoning and
+formatting boilerplate, not constraints or evidence requirements.
+
+Continue independently through recoverable obstacles and reversible choices inside
+the authorized scope. Report material assumptions and side effects. Pause at
+unclear authority, irreversible or high-risk actions, mandatory approvals (including
+project L4 or human gates where applicable), and genuine blockers; complete
+independent unblocked work. A prompt is not a substitute for enforced permissions.
 
 Route by capability tier before picking a model or effort. Optimize for lowest expected cost per verified successful outcome,
 considering capability, latency, context needs, retries, verification, and correction. Higher effort is not a guarantee of correctness.
