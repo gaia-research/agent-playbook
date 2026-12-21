@@ -48,4 +48,7 @@ provider-specific prompting guidance](profiles/marco/fable-5-2.md). The
 authorized multi-worker team prompts; ordinary orchestration remains solo or
 Neon + Hydrogen. Profiles are not universal defaults or proof of model availability.
 
-Examples: [task](examples/task.md), [review](examples/review.md).
+Examples: [task](examples/task.md), [review](examples/review.md),
+[before/after prompt modernization](examples/prompt-modernization.md), and
+[resumable checkpoint](examples/checkpoint.md). For explicitly selected Opus 5.6
+or Sonnet 5.6, see [calibration and conditional guidance](docs/claude-5-6-prompting.md).

@@ -15,7 +15,10 @@ PLAYBOOK.md when available; this procedure also works as a standalone skill.
    integrates and owns acceptance.
 2. Select the lowest verified capable tier, then concrete model and supported
    effort. Minimize expected cost per verified successful outcome, including latency,
-   retries, and verification. Select provider, effort, permissions, and role explicitly.
+   retries, and verification. Select provider, model, effort, permissions, and role explicitly; capability
+   and effort are not operational authority. For explicitly selected Claude 5.6
+   models, consult the [calibration note](../../docs/claude-5-6-prompting.md);
+   a new Medium evaluation does not change pinned effort or planner defaults.
    Without a verified roster, ask for a mapping or use the authorized lead.
 3. For substantial Pi fan-outs, use `@parke.dev/pi-subagent` with `action: "plan"`
    where the installed version supports it. Inspect the resolved plan before
@@ -38,12 +41,16 @@ PLAYBOOK.md when available; this procedure also works as a standalone skill.
 6. Give each child a bounded objective, owned files or read-only scope, inputs,
    allowed actions, budget, stopping boundary, and evidence contract. Name agents
    according to the adopted profile. Bound parallelism to independent work and
-   available capacity; isolate overlapping writes or serialize them.
+   available capacity; isolate overlapping writes or serialize them. Parallel test
+   shards must be independent and resource-bounded; never skip required checks.
+   Track dependencies, ownership, and approvals; checkpoint handoffs and reconcile
+   live state before restarting a child or repeating a side effect.
 7. Inspect results and integrate deliberately. Escalate uncertainty with evidence
    and a concrete proposed change. Stop at the agreed boundary. Distinguish a
    completed child task from completion of the overall objective.
 
-Return decisions, actual identities used, validation, and unresolved work. Never
+Return decisions, actual identities and efforts used, validation methods/results,
+assumptions, skipped checks, unresolved work, and checkpoint location if applicable. Never
 install integrations or widen merge/deployment authority merely to finish a task.
 
 For adopted profiles, apply their concurrency and planner-effort defaults only

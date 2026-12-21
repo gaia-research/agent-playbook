@@ -33,10 +33,28 @@ Use an explicit profile or operator choice for concrete model mappings. Unknown
 availability stays unknown. Never silently change model, provider, effort, or
 billing route when a requested configuration fails.
 
+Research proportionately: start with authoritative inputs, resolve material gaps,
+and stop when the evidence supports the decision or the agreed budget is reached.
+Do not limit discovery in ways that hide correctness or security risks.
+
 Use parallel work only for independent tasks whose benefit exceeds coordination
 cost. Bound concurrency and budgets before dispatch. Assign clear ownership and
 acceptance evidence; avoid overlapping mutations. Escalate with the failed
 attempt, evidence, remaining uncertainty, and proposed change in scope or cost.
+
+## Resumable work
+
+For interruptible or multi-stage work, maintain a task-local checkpoint in an
+already authorized workspace, handoff, or shared board. Record scope and authority,
+revision, decisions, completed and pending acceptance criteria, exact file paths,
+validation results, unresolved risks, outstanding approvals, and next action.
+Record external mutations and returned IDs immediately after success or ambiguous
+failure, before another dependent action; never include secrets or sensitive data.
+On resumption, reconcile the checkpoint against current state, revision, approvals,
+and actual tool results. Verify ambiguous actions before retrying; do not repeat
+confirmed effects or treat an old approval as new authority. Checkpoint at phase
+boundaries and before a pause or context transition. This is task state, not
+consent to write persistent personal memory. See the [checkpoint template](examples/checkpoint.md).
 
 ## Completion
 
