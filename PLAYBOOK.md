@@ -19,13 +19,24 @@ coordinates integration and remains accountable; workers execute bounded tasks;
 reviewers independently inspect evidence; advisors recommend without assuming
 execution rights. Planning, preview, pushing, merging, deploying, and end-to-end
 operation are distinct permissions and completion states. Never infer merge or
-production authorization from approval of a preview.
+production authorization from approval of a preview. Verify and obtain required
+approvals before publishing to production; verify live operation separately afterward.
 
 ## Intent, evidence, and cost
 
-Give capable agents a mission, constraints, authority, and observable definition
-of done. Give routine workers precise mechanical instructions when judgment adds
-little. Prefer existing canonical tools and skills over another workflow.
+Give capable agents an outcome-oriented brief: mission, relevant context, scope,
+authority, observable acceptance criteria, and deliverables. Leave reversible
+implementation choices to the agent; prescribe a method only when compatibility,
+risk, reproducibility, or an explicit requirement justifies it. Give routine
+workers precise mechanical instructions when judgment adds little. Prefer existing
+canonical tools and skills over another workflow. Remove redundant reasoning and
+formatting boilerplate, not constraints or evidence requirements.
+
+Continue independently through recoverable obstacles and reversible choices inside
+the authorized scope. Report material assumptions and side effects. Pause at
+unclear authority, irreversible or high-risk actions, mandatory approvals (including
+project L4 or human gates where applicable), and genuine blockers; complete
+independent unblocked work. A prompt is not a substitute for enforced permissions.
 
 Route by capability tier before picking a model or effort. Optimize for lowest expected cost per verified successful outcome,
 considering capability, latency, context needs, retries, verification, and correction. Higher effort is not a guarantee of correctness.
@@ -33,10 +44,28 @@ Use an explicit profile or operator choice for concrete model mappings. Unknown
 availability stays unknown. Never silently change model, provider, effort, or
 billing route when a requested configuration fails.
 
+Research proportionately: start with authoritative inputs, resolve material gaps,
+and stop when the evidence supports the decision or the agreed budget is reached.
+Do not limit discovery in ways that hide correctness or security risks.
+
 Use parallel work only for independent tasks whose benefit exceeds coordination
 cost. Bound concurrency and budgets before dispatch. Assign clear ownership and
 acceptance evidence; avoid overlapping mutations. Escalate with the failed
 attempt, evidence, remaining uncertainty, and proposed change in scope or cost.
+
+## Resumable work
+
+For interruptible or multi-stage work, maintain a task-local checkpoint in an
+already authorized workspace, handoff, or shared board. Record scope and authority,
+revision, decisions, completed and pending acceptance criteria, exact file paths,
+validation results, unresolved risks, outstanding approvals, and next action.
+Record external mutations and returned IDs immediately after success or ambiguous
+failure, before another dependent action; never include secrets or sensitive data.
+On resumption, reconcile the checkpoint against current state, revision, approvals,
+and actual tool results. Verify ambiguous actions before retrying; do not repeat
+confirmed effects or treat an old approval as new authority. Checkpoint at phase
+boundaries and before a pause or context transition. This is task state, not
+consent to write persistent personal memory. See the [checkpoint template](examples/checkpoint.md).
 
 ## Completion
 
