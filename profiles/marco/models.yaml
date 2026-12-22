@@ -80,6 +80,18 @@ models:
     documentation: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-carbon
     agy_documentation: https://antigravity.google/docs/cli/headless/
     runtime_verified: false
+  - alias: helium
+    provider: antigravity
+    # model_id is third-party-sourced; agy slugs follow the documented effort-suffix pattern. Confirm with agy models.
+    model_id: gemini-helium
+    agy_cli_model_slugs: [gemini-helium-low, gemini-helium-medium, gemini-helium-high, gemini-helium-xhigh]
+    role: evaluation_candidate_agy_orchestrator_executor
+    evaluated: "2026-12-22"
+    supported_efforts_official: [low, medium, high, xhigh]
+    evidence: official_google_blog_and_antigravity_docs_not_runtime_api_id_third_party
+    documentation: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+    agy_documentation: https://antigravity.google/docs/models
+    runtime_verified: false
   - alias: argon
     historical: true
     superseded_for_gaia_routing_by: gemini-4-neon
