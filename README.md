@@ -46,7 +46,9 @@ The profile records [GPT-6.2 Sol/Astra checkpoint succession and prompting guida
 provider-specific prompting guidance](profiles/marco/fable-5-2.md). The
 [AGY native swarm policy](profiles/marco/agy-swarm.md) governs explicitly
 authorized multi-worker team prompts; ordinary orchestration remains solo or
-Neon + Hydrogen. Profiles are not universal defaults or proof of model availability.
+Neon + Hydrogen. The [Gemini Helium evaluation note](profiles/marco/gemini-helium.md) and its
+[2026-12-22 handoff](docs/handoffs/2026-12-22-gemini-helium-harness-watch.md)
+record a candidate AGY executor. Profiles are not universal defaults or proof of model availability.
 
 Examples: [task](examples/task.md), [review](examples/review.md),
 [before/after prompt modernization](examples/prompt-modernization.md), and
