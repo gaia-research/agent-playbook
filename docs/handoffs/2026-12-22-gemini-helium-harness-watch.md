@@ -20,7 +20,7 @@ runtime changed. Labels: **[vendor]** official page read this run;
 - **Antigravity app v2.42.0 [vendor]**: no skills or CLI change; plugin hook
   confirmation on enable; Helium is the default Orchestrator executor.
 
-## Verified
+## Sources read (nothing verified at runtime)
 
 Read the sources listed in the profile and the Claude Code changelog
 (2.1.347-2.1.354 only; the page is very long and older parts were not read).
