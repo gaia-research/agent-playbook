@@ -51,4 +51,5 @@ Neon + Hydrogen. Profiles are not universal defaults or proof of model availabil
 Examples: [task](examples/task.md), [review](examples/review.md),
 [before/after prompt modernization](examples/prompt-modernization.md), and
 [resumable checkpoint](examples/checkpoint.md). For explicitly selected Opus 5.6
-or Sonnet 5.6, see [calibration and conditional guidance](docs/claude-5-6-prompting.md).
+or Sonnet 5.6, see [calibration and conditional guidance](docs/claude-5-6-prompting.md)
+(latest: [2026-12-29 watch handoff](docs/handoffs/2026-12-29-model-harness-watch.md)).

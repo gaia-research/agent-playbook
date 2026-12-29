@@ -115,3 +115,12 @@ into every task prompt or change live configuration in a documentation PR.
 - Exercise valid requests, rejected parameter/prefix cases, tool calls, streamed
   stop reasons, interrupted/resumed actions, privacy and fail-closed routing in
   non-production before rollout. No runtime validation was performed for this PR.
+
+## Addendum 2026-12-29: Claude Code 2.1.354 and API notes (vendor-documented, not runtime-verified)
+
+Sources: [Claude Code changelog](https://code.claude.com/docs/en/changelog) (2.1.354, 21 Dec) and
+[API release notes](https://platform.claude.com/docs/en/release-notes/overview) (21-22 Dec). Read 2026-12-29; nothing below was run.
+
+- Claude Code: `sonnet` on Sonnet 5.6 errors if `CLAUDE_CODE_EXTRA_BODY` sets thinking to `disabled` or `between_tools`; remove it or pin the older Sonnet. Saved 5.5 effort settings do not carry over; effort starts at medium. Skills with `model: opus|sonnet|haiku` now follow the session's version of that family on Bedrock, Google Cloud and Foundry, and a skill's `model` applies for one turn only. Plugins installed from npm need npm 7+.
+- API: new stop reason `schema_enforcement_failed` (structured outputs / strict tools, models after 5.5); handle it. Sonnet 5.6 defaults to medium effort (5.5 defaulted to high). Beta, unadopted: Resumable Messages (resumption token after `max_tokens`/timeout/`pause_turn`) and thinking titles.
+- None of this changes a role, alias or effort pin here.
