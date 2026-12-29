@@ -69,6 +69,16 @@ specialist fails closed if unavailable. Parallelize independent tasks, reconcile
 results, and verify actual outcomes. For substantial Pi fan-outs use `action:
 "plan"` where supported before dispatch.
 
+## Claude 5.6 calibration (2026-12-22)
+
+When **explicitly authorized** to evaluate or use Opus 5.6 or Sonnet 5.6 without
+a pinned effort, start calibration at Medium. Compare lower/higher effort on the
+actual workload before recommending a standing default. This does not supersede
+the MAX/HIGH planner preference for established routes or any explicit effort,
+identity, reviewer, or provider pin. Higher effort requires an authorized choice;
+there is no automatic checkpoint succession for either Claude family in this PR.
+See [Claude 5.6 prompting and migration](../../docs/claude-5-6-prompting.md).
+
 ## Review routing and convergence (operator decision, 2026-11-27)
 
 Use the centralized `pi-reviewer` path to democratize access to a consistent

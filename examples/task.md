@@ -1,13 +1,12 @@
 # Example task brief
 
-Mission: fix the parser's handling of an empty input without changing other inputs.
-Source: repository code, its tests, and applicable project instructions.
-Constraints: no new dependencies; preserve existing public API.
-Authority: inspect, edit the parser and relevant tests, run checks. No merge or
-production deployment. Push and open a PR only if separately authorized.
-Done: regression demonstrated, fix validated, evidence and limitations recorded.
-Coordination: lead handles this small task; use an authorized reviewer if useful.
-Output: concise changed behavior, checks run, and unresolved issues. If GitHub
-handoff is authorized, follow PLAYBOOK.md for its exact delivery receipt.
+Mission: correct the parser's handling of empty input without changing other inputs.
+Context: repository code, tests, and applicable project instructions.
+Scope: parser and relevant tests; preserve the public API; no new dependencies.
+Authority: inspect, edit and validate locally; no merge or production deployment.
+Push/PR only with separate authorization. Lead executes; authorized review if useful.
+Acceptance: reproduce the failure, then demonstrate regression and existing tests pass.
+Deliverable: changes, check methods/results and limitations; if PR delivery is
+authorized, use the [canonical receipt](../PLAYBOOK.md#github-delivery-and-independent-review).
 
-No model, billing route, or parallel-agent availability is assumed by this brief.
+No model, billing route, or delegation permission is implied.
