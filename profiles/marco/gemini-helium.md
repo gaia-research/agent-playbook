@@ -9,7 +9,7 @@ AGY dispatch or account entitlement check was made. Claims are labelled
 
 - **[vendor]** Launched 2026-12-18 for the Gemini API, AI Studio and Antigravity.
   Described as built for focused execution, high-frequency coding and parallel
-  subagent work; it replaces Hydrogen as the Gemini app default.
+  subagent work; it is said to replace Hydrogen as the Gemini app default (which of the sources below says so was not recorded).
 - **[vendor]** Antigravity thinking levels: Low, Medium, High (default), Extra.
   AGY CLI maps them to `low`, `medium`, `high`, `xhigh`; the documented slug
   pattern is effort-suffixed (see `models.yaml`).
