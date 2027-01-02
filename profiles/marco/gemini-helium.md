@@ -36,7 +36,7 @@ with tests rather than trusting that claim. Reuse the Carbon brief shape.
 ## Gaia handling
 
 - Roster roles unchanged. Proposed routing is a decision line in the handoff.
-- Pricing **[vendor]**: $1.50 / $7.50 per million input/output tokens, same as Hydrogen.
+- Pricing **[vendor]**: $1.50 / $7.50 per million input/output tokens. No file in this repository records Hydrogen's price, so no comparison is made.
 - Hydrogen remains available in the API per third-party reports; confirm before
   assuming any retirement.
 

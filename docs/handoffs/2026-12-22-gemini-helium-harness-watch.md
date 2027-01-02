@@ -9,7 +9,7 @@ runtime changed. Labels: **[vendor]** official page read this run;
 - **Gemini Helium [vendor]** launched 2026-12-18 (Google blog, Antigravity docs
   and changelog). New profile `profiles/marco/gemini-helium.md` and a
   `models.yaml` entry with `runtime_verified: false`.
-- **Claude Code 2.1.347 to 2.1.354 [vendor]** (official changelog): Claude 5.6
+- **Claude Code 2.1.347 to 2.1.354 [vendor]** (official changelog; its URL was not recorded): Claude 5.6
   models became the Opus/Sonnet defaults in 2.1.354; Enterprise keeps them off
   until an admin enables; the new Opus default requires data retention unless
   the org has ZDR; breaking: Sonnet 5.6 errors if extra-body thinking is
@@ -48,3 +48,8 @@ Nothing was executed against any harness.
   change, which this PR does not make.
 - Public naming: model identifiers appear in repo files by playbook pattern;
   confirm that is acceptable for this release.
+
+## Founder decision, 2027-01-02
+
+Saved choice on the Gaia weekly brief of 2026-12-27 (card P1): "Option A: Merge #10 and #12; run the one-task trial". The trial has
+**not** been run: it needs an Antigravity session. Roster roles stay unchanged until its result is recorded.

@@ -37,6 +37,7 @@ models:
     model_id: gpt-6.3-astra
     supersedes: gpt-6.2-astra
     operator_decision: "2026-12-12"
+    # documentation link not re-read; API specifics in the profile are unchecked.
     documentation: https://developers.openai.com/api/docs/models/gpt-6.3-astra
     runtime_verified: false
   - alias: luna
@@ -82,7 +83,8 @@ models:
     runtime_verified: false
   - alias: helium
     provider: antigravity
-    # model_id is third-party-sourced; agy slugs follow the documented effort-suffix pattern. Confirm with agy models.
+    # model_id is third-party-sourced and agy slugs are inferred from the documented effort-suffix pattern.
+    # Unconfirmed until `agy models` is run.
     model_id: gemini-helium
     agy_cli_model_slugs: [gemini-helium-low, gemini-helium-medium, gemini-helium-high, gemini-helium-xhigh]
     role: evaluation_candidate_agy_orchestrator_executor

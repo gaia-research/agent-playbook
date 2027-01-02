@@ -4,6 +4,8 @@ Operator decision: 2026-12-12. GPT-6.3 Astra (`gpt-6.3-astra`) supersedes GPT-6.
 
 ## Official references
 
+Listed for checking. Their content was not re-read when this profile was written, so the model-specific API statements below are unchecked.
+
 - [GPT-6.3 Astra release](https://openai.com/index/introducing-gpt-6-3-astra/)
 - [Current model prompting and migration guidance](https://developers.openai.com/api/docs/guides/latest-model)
 - [GPT-6.3 Astra model](https://developers.openai.com/api/docs/models/gpt-6.3-astra)

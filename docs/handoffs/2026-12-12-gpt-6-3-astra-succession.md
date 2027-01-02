@@ -8,7 +8,7 @@
 ## Validation
 - Inspected current default-branch PLAYBOOK.md, MEMORY.md, README.md, profile, model registry, prior succession note, prompting skill, and PR #4; code search for Astra identified active references and a historical handoff.
 - Re-fetched all six changed/new documentation/profile files from the feature branch via GitHub contents API. String assertions passed for README link, profile succession, active Astra model ID, unchanged Sol ID, absence of old active Astra ID, historical note, prompting skill link, and new guide fallback/persistent-mode policy.
-- Official references are carried forward from the preceding source-linked guidance; not a fresh provider or API compatibility test.
+- The official reference links in the new profile are not in the preceding guidance and were not re-read for this handoff; no provider or API compatibility test was run. Treat the model-specific API statements as unchecked.
 - No executable tests, YAML parser, local Pi model probes, or independent review performed at handoff creation. No runtime configuration changed. This is documentation-only.
 
 ## Findings / remaining
