@@ -1,5 +1,5 @@
 # Declarative profile data, not native harness config.
-as_of: "2026-11-24"
+as_of: "2026-12-12"
 source: "https://github.com/mbtiongson1/pi-config"
 source_revision: "176a5956b7c35775b204e4bdb9e432521f33d730"
 evidence: mixed_source_config_and_official_provider_docs
@@ -34,10 +34,11 @@ models:
     source_agent: planner-sol
   - alias: astra
     provider: openai
-    model_id: gpt-6.2-astra
-    supersedes: gpt-6-astra
-    operator_decision: "2026-11-18"
-    documentation: https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra
+    model_id: gpt-6.3-astra
+    supersedes: gpt-6.2-astra
+    operator_decision: "2026-12-12"
+    # documentation link not re-read; API specifics in the profile are unchecked.
+    documentation: https://developers.openai.com/api/docs/models/gpt-6.3-astra
     runtime_verified: false
   - alias: luna
     provider: openai
@@ -80,6 +81,19 @@ models:
     documentation: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-carbon
     agy_documentation: https://antigravity.google/docs/cli/headless/
     runtime_verified: false
+  - alias: helium
+    provider: antigravity
+    # model_id is third-party-sourced and agy slugs are inferred from the documented effort-suffix pattern.
+    # Unconfirmed until `agy models` is run.
+    model_id: gemini-helium
+    agy_cli_model_slugs: [gemini-helium-low, gemini-helium-medium, gemini-helium-high, gemini-helium-xhigh]
+    role: evaluation_candidate_agy_orchestrator_executor
+    evaluated: "2026-12-22"
+    supported_efforts_official: [low, medium, high, xhigh]
+    evidence: official_google_blog_and_antigravity_docs_not_runtime_api_id_third_party
+    documentation: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+    agy_documentation: https://antigravity.google/docs/models
+    runtime_verified: false
   - alias: argon
     historical: true
     superseded_for_gaia_routing_by: gemini-4-neon
@@ -98,7 +112,7 @@ models:
     evidence: operator_preference_only
 # Checkpoint succession is global within the matching Sol/Astra family; unrelated
 # families and explicit role permissions do not change. Existing observed effort
-# is historical source evidence, not a runtime-verified 6.2 capability.
+# is historical source evidence, not a runtime-verified capability of a successor checkpoint.
 # observed_effort is not a supported-efforts list. Check the actual model catalog.
 # No automatic translation from display labels or provider/billing substitutions.
 # Carbon is an ADDED frontier option, not a global replacement for Neon,
