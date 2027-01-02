@@ -1,5 +1,5 @@
 # Declarative profile data, not native harness config.
-as_of: "2026-11-24"
+as_of: "2026-12-12"
 source: "https://github.com/mbtiongson1/pi-config"
 source_revision: "176a5956b7c35775b204e4bdb9e432521f33d730"
 evidence: mixed_source_config_and_official_provider_docs
@@ -34,10 +34,10 @@ models:
     source_agent: planner-sol
   - alias: astra
     provider: openai
-    model_id: gpt-6.2-astra
-    supersedes: gpt-6-astra
-    operator_decision: "2026-11-18"
-    documentation: https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra
+    model_id: gpt-6.3-astra
+    supersedes: gpt-6.2-astra
+    operator_decision: "2026-12-12"
+    documentation: https://developers.openai.com/api/docs/models/gpt-6.3-astra
     runtime_verified: false
   - alias: luna
     provider: openai
@@ -98,7 +98,7 @@ models:
     evidence: operator_preference_only
 # Checkpoint succession is global within the matching Sol/Astra family; unrelated
 # families and explicit role permissions do not change. Existing observed effort
-# is historical source evidence, not a runtime-verified 6.2 capability.
+# is historical source evidence, not a runtime-verified capability of a successor checkpoint.
 # observed_effort is not a supported-efforts list. Check the actual model catalog.
 # No automatic translation from display labels or provider/billing substitutions.
 # Carbon is an ADDED frontier option, not a global replacement for Neon,

@@ -1,5 +1,7 @@
 # GPT-6.2 Astra and Sol: checkpoint succession and prompting
 
+> Status (2026-12-12): Sol 6.2 remains active. The Astra 6.2 decision and Astra-specific advice below are historical; [Astra 6.3 guidance](gpt-6-3-astra.md) takes precedence for every active Astra route. Do not dispatch Astra 6.2.
+
 Operator decision: 2026-11-18. This is a **global identity substitution within the same named model families**, not an optional evaluation campaign:
 
 - `gpt-6.1-sol` → `gpt-6.2-sol`
